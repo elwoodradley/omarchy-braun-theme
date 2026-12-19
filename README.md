@@ -1,6 +1,6 @@
 # Braun
 
-Graphite surfaces, warm ivory text and signal orange accents, inspired by the tactile controls of German industrial design.
+A single colored key is easy to find on a calculator full of black buttons. That’s the lesson I took from Braun’s use of color on physical controls. Most of the desktop stays graphite and warm grey so a small hit of signal orange can tell you where you’re working.
 
 ![Braun on Omarchy](preview.png)
 
